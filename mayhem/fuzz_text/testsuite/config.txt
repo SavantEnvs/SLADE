@@ -1,0 +1,5 @@
+#define FOO
+game "doom" { name = "Doom"; values = 1, 2, 3; #ifdef FOO
+ sub { x = 0x10; }
+ #endif
+}

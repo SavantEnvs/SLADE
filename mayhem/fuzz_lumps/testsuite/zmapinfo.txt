@@ -1,0 +1,16 @@
+gameinfo { titlemusic = "D_INTRO" }
+map MAP01 "Entryway"
+{
+  levelnum = 1
+  next = "MAP02"
+  sky1 = "SKY1", 0.5
+  music = "D_RUNNIN"
+  fade = "000000"
+}
+defaultmap { gravity = 800 }
+DoomEdNums
+{
+  3001 = DoomImp
+  9999 = "Light", 1, 2
+}
+include "MAPINFO2"

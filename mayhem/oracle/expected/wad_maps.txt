@@ -1,0 +1,1 @@
+MAP01 ok=1 vertices=2 lines=0 things=1

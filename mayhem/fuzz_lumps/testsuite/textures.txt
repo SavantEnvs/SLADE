@@ -1,0 +1,9 @@
+// comment
+Texture "MYTEX", 128, 64
+{
+  XScale 1.5
+  Patch "WALL00_1", 0, 0 { Translation "112:127=64:79", "inverse" FlipX Alpha 0.5 Style Translucent }
+  Patch "DOOR2_1", 64, 0 { Rotate 90 Blend "#ff0000", 0.5 }
+}
+Flat "FLOOR", 64, 64 { Patch "F_SKY", 0, 0 }
+Sprite "TROOA1", 41, 57 { Offset 19, 52 Patch TROOA1, 0, 0 }
